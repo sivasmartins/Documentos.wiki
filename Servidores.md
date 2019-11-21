@@ -1,5 +1,4 @@
 # **Servidores**
-## Linux
 * Servidor Padrão
 * Servidor de Arquivos
 * Servidor de Banco de Dados
