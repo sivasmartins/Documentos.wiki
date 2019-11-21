@@ -1,5 +1,5 @@
 # **Servidores**
-* Servidor Padrão
+* [Servidor Padrão](https://github.com/sivasmartins/Documentos/wiki/Servidores-Padr%C3%A3o)
 * Servidor de Arquivos
 * Servidor de Banco de Dados
 * Servidor de Controle de Versão
