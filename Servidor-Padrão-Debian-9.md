@@ -38,7 +38,7 @@ Vim
 
     vim /etc/vim/vimrc
 
-Editor Padrão
+#### Editor Padrão
 
 Sistema
 
@@ -48,7 +48,7 @@ Crontab
 
     select-editor
 
-Identificação
+#### Identificação
 
 * Hostname
 
