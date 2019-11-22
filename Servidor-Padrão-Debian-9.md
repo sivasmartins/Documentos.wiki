@@ -149,7 +149,7 @@ Copiar chaves de Acesso
 
 Permissões
 
-    chmod 600 /root/.ssh/authorized_keys
+    chmod 600 /origem/authorized_keys
 
 SSH Server
 
