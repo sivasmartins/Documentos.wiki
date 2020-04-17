@@ -1,6 +1,6 @@
 # Zabbix Server 4.0
 
-#### Repositorios - Debian
+### Debian - Repositorios
     https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/
 
     * Debian 10.0
@@ -40,7 +40,7 @@
     systemctl restart zabbix-server apache2
     systemctl enable zabbix-server apache2
 
-## Repositorios - CentOS
+## CentOS - Repositorios
     https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/
 
     CentOS 8.0
