@@ -1,0 +1,49 @@
+# Zabbix Server 4.0
+
+#### Repositorios - Debian
+    https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/
+
+    * Debian 10.0
+    wget https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/zabbix-release_4.0-3%2Bbuster_all.deb
+    * Debian 9.0
+    wget https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/zabbix-release_4.0-3%2Bjessie_all.deb
+
+#### Install Zabbix server, frontend, agent
+    * Apache/MySQL
+    apt install zabbix-server-mysql zabbix-frontend-php
+
+    * Apache/PostgreSQL
+    apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql
+
+#### Create initial database
+    * Mysql
+    mysql -uroot -p
+    password
+    mysql> create database zabbix character set utf8 collate utf8_bin;
+    mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'password';
+    mysql> quit;
+    zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix
+    
+    * PostgreSQL
+    postgres createuser --pwprompt zabbix
+    postgres createdb -O zabbix zabbix
+    zcat /usr/share/doc/zabbix-server-pgsql*/create.sql.gz | sudo -u zabbix psql zabbix
+
+#### Configure the database for Zabbix server
+    /etc/zabbix/zabbix_server.conf
+    DBPassword=password
+
+#### Configure PHP for Zabbix frontend
+    php_value date.timezone America/Sao_Paulo
+
+#### Start Zabbix server
+    systemctl restart zabbix-server apache2
+    systemctl enable zabbix-server apache2
+
+## Repositorios - CentOS
+    https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/
+
+    CentOS 8.0
+    wget https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/zabbix-release-4.0-2.el8.noarch.rpm
+    CentOS 7.0
+    wget https://repo.zabbix.com/zabbix/4.0/rhel/7/x86_64/zabbix-release-4.0-2.el7.noarch.rpm
