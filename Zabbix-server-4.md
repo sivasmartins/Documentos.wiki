@@ -16,7 +16,7 @@
     apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql
 
 #### Create initial database
-    * Mysql
+##### Mysql
     mysql -uroot -p
     password
     mysql> create database zabbix character set utf8 collate utf8_bin;
@@ -24,6 +24,7 @@
     mysql> quit;
     zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
 
+###### Root password
     -centos
     service mysqld stop
     -debian
@@ -38,7 +39,7 @@
     -debian
     service mysql start    
 
-    * PostgreSQL
+##### PostgreSQL
     postgres createuser --pwprompt zabbix
     postgres createdb -O zabbix zabbix
     zcat /usr/share/doc/zabbix-server-pgsql*/create.sql.gz | sudo -u zabbix psql zabbix
