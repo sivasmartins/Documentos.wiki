@@ -22,8 +22,22 @@
     mysql> create database zabbix character set utf8 collate utf8_bin;
     mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'password';
     mysql> quit;
-    zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p
-    
+    zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
+
+    -centos
+    service mysqld stop
+    -debian
+    service mysql stop
+    mysqld_safe --skip-grant-tables &
+    mysql
+    UPDATE mysql.user SET Password=PASSWORD('123456') WHERE User='root';
+    FLUSH PRIVILEGES; exit;
+    mysqladmin -u root -p shutdown
+    -centos
+    service mysqld start
+    -debian
+    service mysql start    
+
     * PostgreSQL
     postgres createuser --pwprompt zabbix
     postgres createdb -O zabbix zabbix
