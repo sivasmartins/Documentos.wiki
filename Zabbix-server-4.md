@@ -22,7 +22,7 @@
     mysql> create database zabbix character set utf8 collate utf8_bin;
     mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'password';
     mysql> quit;
-    zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix
+    zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p
     
     * PostgreSQL
     postgres createuser --pwprompt zabbix
