@@ -42,6 +42,7 @@
 
 ## CentOS - Repositorios
     https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/
+
     * CentOS 8.0
     rpm -Uvh https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/zabbix-release-4.0-2.el8.noarch.rpm
     dnf clean all
@@ -49,7 +50,7 @@
     rpm -Uvh https://repo.zabbix.com/zabbix/4.0/rhel/7/x86_64/zabbix-release-4.0-2.el7.noarch.rpm
     dnf clean all
 
-    #### Install Zabbix server, frontend, agent
+#### Install Zabbix server, frontend, agent
     * Apache/MySQL
     dnf install zabbix-server-mysql zabbix-web-mysql
 
