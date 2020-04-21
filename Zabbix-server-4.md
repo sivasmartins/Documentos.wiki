@@ -5,8 +5,6 @@
 
     * Debian 10.0
     wget https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/zabbix-release_4.0-3%2Bbuster_all.deb
-    * Debian 9.0
-    wget https://repo.zabbix.com/zabbix/4.0/debian/pool/main/z/zabbix-release/zabbix-release_4.0-3%2Bjessie_all.deb
 
 #### Install Zabbix server, frontend, agent
     * Apache/MySQL
@@ -37,6 +35,11 @@
     mysql> create database zabbix character set utf8 collate utf8_bin;
     mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'zabbix';
     mysql> quit;
+    -----
+    Bug: ERROR 1118 (42000) at line 1278: Row size too large (> 8126) 
+    SET SESSION innodb_strict_mode=OFF;
+    SET SESSION innodb_strict_mode=ON;
+    -----
     zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
    
 ##### PostgreSQL
