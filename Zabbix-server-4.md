@@ -43,9 +43,11 @@
     zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
    
 ##### PostgreSQL
-    postgres createuser --pwprompt zabbix
-    postgres createdb -O zabbix zabbix
-    zcat /usr/share/doc/zabbix-server-pgsql*/create.sql.gz | zabbix psql zabbix
+    su - postgres
+     createuser --pwprompt zabbix
+     createdb -O zabbix zabbix
+     
+     zcat /usr/share/doc/zabbix-server-pgsql/create.sql.gz | psql -U zabbix zabbix
 
 #### Configure the database for Zabbix server
     vim /etc/zabbix/zabbix_server.conf
