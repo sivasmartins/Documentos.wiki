@@ -16,15 +16,7 @@
     apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql
 
 #### Create initial database
-##### Mysql
-    mysql -uroot -p
-    password
-    mysql> create database zabbix character set utf8 collate utf8_bin;
-    mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'password';
-    mysql> quit;
-    zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
-
-###### Root password
+###### Root password mysql
     -centos
     service mysqld stop
     -debian
@@ -37,18 +29,27 @@
     -centos
     service mysqld start
     -debian
-    service mysql start    
+    service mysql start 
 
+##### Mysql
+    mysql -uroot -p
+    password
+    mysql> create database zabbix character set utf8 collate utf8_bin;
+    mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'zabbix';
+    mysql> quit;
+    zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
+   
 ##### PostgreSQL
     postgres createuser --pwprompt zabbix
     postgres createdb -O zabbix zabbix
-    zcat /usr/share/doc/zabbix-server-pgsql*/create.sql.gz | sudo -u zabbix psql zabbix
+    zcat /usr/share/doc/zabbix-server-pgsql*/create.sql.gz | zabbix psql zabbix
 
 #### Configure the database for Zabbix server
     vim /etc/zabbix/zabbix_server.conf
-    DBPassword=password
+    DBPassword=zabbix
 
 #### Configure PHP for Zabbix frontend
+    vim /etc/apache2/conf-available/zabbix.conf
     php_value date.timezone America/Sao_Paulo
 
 #### Start Zabbix server
