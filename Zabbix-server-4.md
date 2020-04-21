@@ -67,13 +67,10 @@
     * CentOS 8.0
     rpm -Uvh https://repo.zabbix.com/zabbix/4.0/rhel/8/x86_64/zabbix-release-4.0-2.el8.noarch.rpm
     dnf clean all
-    * CentOS 7.0
-    rpm -Uvh https://repo.zabbix.com/zabbix/4.0/rhel/7/x86_64/zabbix-release-4.0-2.el7.noarch.rpm
-    dnf clean all
 
 #### Install Zabbix server, frontend, agent
     * Apache/MySQL
-    dnf install zabbix-server-mysql zabbix-web-mysql
+    dnf install zabbix40-server-mysql zabbix40-web-mysql
 
     * Apache/PostgreSQL
     dnf install zabbix-server-pgsql zabbix-web-pgsql 
@@ -83,7 +80,7 @@
     mysql -uroot -p
     password
     mysql> create database zabbix character set utf8 collate utf8_bin;
-    mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'password';
+    mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'zabbix';
     mysql> quit;
     zcat /usr/share/doc/zabbix-server-mysql*/create.sql.gz | mysql -uzabbix -p zabbix
 
