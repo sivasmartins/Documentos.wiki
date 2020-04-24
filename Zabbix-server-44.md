@@ -1,4 +1,4 @@
-# Zabbix Server 4.0
+# Zabbix Server 4.4
 
 ## Debian - Repositorios
     https://repo.zabbix.com/zabbix/4.4/debian/pool/main/z/zabbix-release/
@@ -8,25 +8,23 @@
 
 #### Install Zabbix server, frontend, agent
     * Apache/MySQL
-    apt install zabbix-server-mysql zabbix-frontend-php
+    apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf
+    * Ngix/MySQL
+    apt install zabbix-server-mysql zabbix-frontend-php zabbix-nginx-conf
 
     * Apache/PostgreSQL
-    apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql
+    apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql zabbix-apache-conf
+    * Ngix/PostgreSQL
+    apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql zabbix-nginx-conf
 
 #### Create initial database
 ###### Root password mysql
-    -centos
-    service mysqld stop
-    -debian
     service mysql stop
     mysqld_safe --skip-grant-tables &
     mysql
     UPDATE mysql.user SET Password=PASSWORD('123456') WHERE User='root';
     FLUSH PRIVILEGES; exit;
     mysqladmin -u root -p shutdown
-    -centos
-    service mysqld start
-    -debian
     service mysql start 
 
 ##### Mysql
@@ -41,7 +39,7 @@
     SET SESSION innodb_strict_mode=ON;
     -----
     zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
-   
+
 ##### PostgreSQL
     su - postgres
      createuser --pwprompt zabbix
