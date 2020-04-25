@@ -48,9 +48,22 @@
     DBPassword=zabbix
 
 #### Configure PHP for Zabbix frontend
+    *Apache
     vim /etc/apache2/conf-available/zabbix.conf
     php_value date.timezone America/Sao_Paulo
 
+    *Ngix
+    vim /etc/zabbix/nginx.conf
+    (descomentar))
+    # listen 80;
+    # server_name example.com;
+    vim /etc/zabbix/php-fpm.conf
+    ;php_value[date.timezone] = America/Sao_Paulo
+
 #### Start Zabbix server
+    *Zabbix/Apache
     systemctl restart zabbix-server apache2
     systemctl enable zabbix-server apache2
+    *Zabbix/Ngix
+    systemctl restart zabbix-server zabbix-agent nginx php7.3-fpm
+    systemctl enable zabbix-server zabbix-agent nginx php7.3-fpm
