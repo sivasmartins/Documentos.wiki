@@ -6,11 +6,11 @@
     * Debian 10.0
     wget https://repo.zabbix.com/zabbix/4.4/debian/pool/main/z/zabbix-release/zabbix-release_4.4-1%2Bbuster_all.deb
 
-#### Install Zabbix server, frontend, agent
+#### Install Zabbix server, frontend, DB
     * Apache/MySQL
-    apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf
+    apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-get zabbix-sender
     * Ngix/MySQL
-    apt install zabbix-server-mysql zabbix-frontend-php zabbix-nginx-conf
+    apt install zabbix-server-mysql zabbix-frontend-php zabbix-nginx-conf zabbix-get zabbix-sender
 
     * Apache/PostgreSQL
     apt install zabbix-server-pgsql zabbix-frontend-php php7.3-pgsql zabbix-apache-conf
@@ -53,8 +53,8 @@
     php_value date.timezone America/Sao_Paulo
 
     *Ngix
+    (descomentar)
     vim /etc/zabbix/nginx.conf
-    (descomentar))
     # listen 80;
     # server_name example.com;
     vim /etc/zabbix/php-fpm.conf
@@ -65,5 +65,5 @@
     systemctl restart zabbix-server apache2
     systemctl enable zabbix-server apache2
     *Zabbix/Ngix
-    systemctl restart zabbix-server zabbix-agent nginx php7.3-fpm
-    systemctl enable zabbix-server zabbix-agent nginx php7.3-fpm
+    systemctl restart zabbix-server nginx php7.3-fpm
+    systemctl enable zabbix-server nginx php7.3-fpm
