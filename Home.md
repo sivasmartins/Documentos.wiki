@@ -1,3 +1,3 @@
 **Documentação de Instalação**
 
-* **[Implantação](https://github.com/sivasmartins/Documentos/wiki/1.-Produtos)**
+* **[Catálogo de Serviços](https://github.com/sivasmartins/Documentos/wiki/1.-Produtos)**
