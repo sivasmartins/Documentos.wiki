@@ -1,4 +1,4 @@
-# Debian
+# Debian 10
 ## Pacotes Básicos
     apt install gnupg2 apt-transport-https software-properties-common
 
