@@ -31,3 +31,14 @@ vim /etc/grafana/grafana.ini
 
     Usuario: admin
     Senha: admin
+
+## Integração Zabbix
+    Configuration –> Plugins
+    Localizar: zabbix
+    Enable
+    
+    Configuration –> Data Sources
+    URL -> HTTP: http://IP_URL/zabbix/api_jsonrpc.php
+    Access:  Browser
+    Zabbix API details: usuario e senha do zabbix
+    Save & Test
