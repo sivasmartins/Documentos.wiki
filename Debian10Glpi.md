@@ -1,4 +1,4 @@
-# GLPI v.9.x.x
+# GLPI v.9.4.6
 
 ## Install
 
