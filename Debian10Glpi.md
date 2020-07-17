@@ -34,15 +34,15 @@
 
 ### Create initial database
 #### Root password mysql
-    service mysql stop
+    > service mysql stop
 
-    mysqld_safe --skip-grant-tables &
-    mysql
-    UPDATE mysql.user SET Password=PASSWORD('123456') WHERE User='root';
-    FLUSH PRIVILEGES; exit;
-    mysqladmin -u root -p shutdown
+    > mysqld_safe --skip-grant-tables &
+    > mysql
+    > UPDATE mysql.user SET Password=PASSWORD('123456') WHERE User='root';
+    > FLUSH PRIVILEGES; exit;
+    > mysqladmin -u root -p shutdown
 
-    service mysql start 
+    > service mysql start
 
 #### GLPI
     > mysql -uroot -p
