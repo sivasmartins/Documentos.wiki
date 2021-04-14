@@ -7,9 +7,11 @@
     wget https://repo.zabbix.com/zabbix/5.0/debian/pool/main/z/zabbix-release/zabbix-release_5.0-1%2Bbuster_all.deb
 
 #### Install Zabbix server, frontend, DB
-    * Apache/MySQL
+    * MySQL
+    apt install mariadb-server
+    * Zabbix/Apache
     apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-get zabbix-sender zabbix-cli
-    * Ngix/MySQL
+    * Zabbix/Ngix
     apt install zabbix-server-mysql zabbix-frontend-php zabbix-nginx-conf zabbix-get zabbix-sender zabbix-cli
 
     * Apache/PostgreSQL
