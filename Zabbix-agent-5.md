@@ -27,4 +27,33 @@ vim /etc/zabbix/zabbix-agent.conf
 ### Configuration
 vim /etc/zabbix/zabbix-agent.conf
 
-    ...
+# Monitoramento Mysql com Agente
+
+cp /usr/share/doc/zabbix-agent/userparameter_mysql.conf /etc/zabbix/zabbix-agent.d/
+
+    CREATE USER 'zabbixmon'@'%' IDENTIFIED BY '<sua_senha>';
+    GRANT USAGE,REPLICATION CLIENT,PROCESS,SHOW DATABASES,SHOW VIEW ON *.* TO 'zabbixmon'@'%';
+    FLUSH PRIVILEGES;
+    quit;
+
+    mkdir -p /var/lib/zabbix
+    chown zabbix. -R /var/lib/zabbix/
+
+    vim /var/lib/zabbix/.my.cnf
+    [client]
+    user=zabbixmon
+    password=
+
+systemctl restart zabbix-agent
+
+    #Teste
+    su zabbix -s /bin/bash
+    zabbix_agentd -t mysql.ping[localhost,3306]
+
+### Erro
+    mysql -u root -p
+    use mysql;
+    UPDATE user SET plugin='mysql_native_password' WHERE User='root';
+    FLUSH PRIVILEGES;
+    exit;
+systemctl restart mysql
