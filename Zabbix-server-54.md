@@ -1,4 +1,4 @@
-# Zabbix Server 5.2
+# Zabbix Server 5.4
 
 ## Debian - Repositorios
     https://repo.zabbix.com/zabbix/5.4/debian/pool/main/z/zabbix-release/
