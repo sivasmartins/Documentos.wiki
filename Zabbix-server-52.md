@@ -1,7 +1,7 @@
-# Zabbix Server 5.0
+# Zabbix Server 5.2
 
 ## Debian - Repositorios
-    https://repo.zabbix.com/zabbix/5.0/debian/pool/main/z/zabbix-release/
+    https://repo.zabbix.com/zabbix/5.2/debian/pool/main/z/zabbix-release/
 
     * Debian 10.0
     wget https://repo.zabbix.com/zabbix/5.2/debian/pool/main/z/zabbix-release/zabbix-release_5.2-1+debian10_all.deb
