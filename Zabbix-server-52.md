@@ -11,15 +11,14 @@
 #### Apache/MariaDB
   
     * DB
-    apt install mariadb-server
+    apt install mariadb-server -y
     * Server/Frontend
-    apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-get zabbix-sender zabbix-cli
+    apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-get zabbix-sender zabbix-cli -y
 
-    * Create initial database
-    ** Root password mysql
+    * Root password mysql
     mysql_secure_installation
 
-    * Mysql
+    * Create initial database
     mysql -uroot -p
     password
     mysql> create database zabbix character set utf8 collate utf8_bin;
