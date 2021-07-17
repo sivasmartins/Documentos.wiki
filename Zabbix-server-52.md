@@ -5,6 +5,8 @@
 
     * Debian 10.0
     wget https://repo.zabbix.com/zabbix/5.2/debian/pool/main/z/zabbix-release/zabbix-release_5.2-1+debian10_all.deb
+    dpkg -i zabbix-release_5.2-1+debian10_all.deb
+    apt update
 
 #### Apache/MariaDB
   
