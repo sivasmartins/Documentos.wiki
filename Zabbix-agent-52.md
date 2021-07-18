@@ -13,7 +13,7 @@
     apt install zabbix-agent2 -y
 
     * Configuration
-    vim /etc/zabbix/zabbix-agent.conf
+    vim /etc/zabbix/zabbix-agent.conf ou vim /etc/zabbix/zabbix-agent2.conf 
     ############ GENERAL PARAMETERS #################
     # Option: PidFile
     PidFile=/run/zabbix/zabbix_agentd.pid
