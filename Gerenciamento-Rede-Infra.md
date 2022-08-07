@@ -1,4 +1,6 @@
-# Debian
+# Zabbix
+
+## Debian
 
 ### Server
 
