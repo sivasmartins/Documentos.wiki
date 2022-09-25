@@ -9,7 +9,7 @@
 
 ### Preinstall (opt)
 
-    > apt install php-cli php-cas php-imap php-ldap php-xmlrpc php-soap php-snmp php-apcu -y
+    > apt install php-cli php-cas php-imap php-ldap php-xmlrpc php-soap php-snmp php-apcu php-intl php-zip php-bz2 -y
 
 ### PHP.ini
 
@@ -21,6 +21,7 @@
     magic_quotes_sybase = off ;
     session.auto_start = off ;
     session.use_trans_sid = 0 ; // not mandatory but adviced
+    session.cookie_httponly = on
 
 ### Download
 
