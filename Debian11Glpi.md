@@ -79,5 +79,6 @@ mysql_secure_installation
 
 ### Apache
 vim /var/www/html/index.html
-<meta http-equiv="refresh" content="1; url=/zabbix/">
+
+    <meta http-equiv="refresh" content="1; url=/glpi/">
 
