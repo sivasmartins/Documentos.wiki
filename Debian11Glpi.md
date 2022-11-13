@@ -26,8 +26,8 @@
 ### Download
 
     > cd /tmp
-    > wget https://github.com/glpi-project/glpi/releases/download/10.0.3/glpi-10.0.3.tgz
-    > tar -xvzf glpi-9.3.3.tgz
+    > wget https://github.com/glpi-project/glpi/releases/download/10.0.5/glpi-10.0.5.tgz
+    > tar -xvzf glpi-10.0.5.tgz
     > cp -Rf glpi /var/www/html
     # permitions
     > chmod 775 /var/www/html/* -Rf
