@@ -34,7 +34,8 @@
 
 ### OCS INSTALL
 
-#### Download 
+#### Download
+    cd /tmp
     wget https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases/download/2.11.1/OCSNG_UNIX_SERVER-2.11.1.tar.gz
     tar xvf OCSNG_UNIX_SERVER-2.11.1.tar.gz
     cd OCSNG_UNIX_SERVER-2.11.1
@@ -47,8 +48,8 @@
     DB_SERVER_PWD="ocspass"
 
 #### Database Import
-    mysql -u root -p ocsdb < /root/OCSNG_UNIX_SERVER-2.10.0/ocsreports/files/ocsbase.sql > log.log
-
+    mysql -u ocsuser -p ocsdb < /tmp/OCSNG_UNIX_SERVER-2.11.1/ocsreports/files/ocsbase.sql > log.log
+    #ocspass
 #### Install
     ./setup.sh
 
