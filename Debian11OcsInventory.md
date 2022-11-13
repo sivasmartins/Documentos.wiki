@@ -37,7 +37,7 @@
 #### Download 
     wget https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases/download/2.11.1/OCSNG_UNIX_SERVER-2.11.1.tar.gz
     tar xvf OCSNG_UNIX_SERVER-2.11.1.tar.gz
-    cd OCSNG_UNIX_SERVER
+    cd OCSNG_UNIX_SERVER-2.11.1
 
 #### Config setup.sh
     :~# vim setup.sh
