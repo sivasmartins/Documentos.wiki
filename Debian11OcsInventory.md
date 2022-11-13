@@ -80,3 +80,22 @@
 #### After Install
     cd /usr/share/ocsinventory-reports/ocsreports/
     mv install.php install.php.old
+
+#### Crontab
+    # cd /usr/share/ocsinventory-reports/ocsreports/crontab/
+    # Confirm if the paths are ok
+    # ./cron_all_software.php
+    # ./cron_cve_computer.php
+    # ./cron_cve.php
+    # ./cron_ipdiscover.php
+    # ./cron_purge_history.php
+    # ./cron_report_notification.php
+    # ./cron_wol.php
+
+    crontab -e
+    0 23 * * * cd /usr/share/ocsinventory-reports/ocsreports/crontab/ && php cron_all_software.php
+
+
+
+
+
