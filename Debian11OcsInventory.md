@@ -35,8 +35,8 @@
 ### OCS INSTALL
 
 #### Download 
-    wget https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases/download/2.10.0/OCSNG_UNIX_SERVER-2.10.0.tar.gz
-    tar xvf OCSNG_UNIX_SERVER-2.10.0.tar.gz
+    wget https://github.com/OCSInventory-NG/OCSInventory-ocsreports/releases/download/2.11.1/OCSNG_UNIX_SERVER-2.11.1.tar.gz
+    tar xvf OCSNG_UNIX_SERVER-2.11.1.tar.gz
     cd OCSNG_UNIX_SERVER
 
 #### Config setup.sh
