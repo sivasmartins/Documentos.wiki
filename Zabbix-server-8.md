@@ -24,7 +24,7 @@
     
     zcat /usr/share/zabbix/sql-scripts/mysql/server.sql.gz | mysql --default-character-set=utf8mb4 -uzabbix -p zabbix
     -----
-    After import database schema
+    After import database schema: disable log_bin_trust_function_creators
     # mysql -uroot -p
     password
     mysql> set global log_bin_trust_function_creators = 0;
