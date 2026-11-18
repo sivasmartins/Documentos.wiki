@@ -6,7 +6,7 @@
     * Debian 13.0
     wget https://repo.zabbix.com/zabbix/8.0/release/debian/pool/main/z/zabbix-release/zabbix-release_latest_8.0+debian13_all.deb
 
-#### Install Zabbix server, frontend, agent
+#### Install Zabbix server, frontend, agent - Mysql/MariaDB
     * Apache/MySQL
     apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-agent
     apt install mariadb-server
